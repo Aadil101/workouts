@@ -107,7 +107,7 @@ data repo, merge any export sitting in the sync folder, write the plan, commit a
 A machine that only runs the planner therefore never needs a manual `git pull`:
 
 ```sh
-~/src/workouts/weekly.sh
+~/Developer/workouts/weekly.sh
 ```
 
 It is safe to run whenever. A week with no new export is normal, not an error, and
